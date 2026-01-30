@@ -1,0 +1,15 @@
+Tech Stack
+
+Backend: Django + Django REST Framework
+
+Database: PostgreSQL (Supabase)
+
+Frontend: Next.js (React)
+
+Deployment:
+
+Backend → Render
+
+Frontend → Vercel
+
+DB → Supabase
